@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f6f8f5;
+    color: #100202;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* Header */
+
+.header {
+    background-color: #163345;
+    padding: 18px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.nav-link:hover {
+    border-bottom: 2px solid white;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #ffd166;
+}
+
+
+/* Main Content */
+
+#app {
+    min-height: 70vh;
+}
+
+
+/* Animation */
+
+.page {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Hero */
+
+.hero {
+    background-color: #e5f2e8;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #243B4A;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #2F4858;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #243B4A;
+}
+
+
+/* Sections */
+
+.section {
+    padding: 60px 0;
+}
+
+.section h1,
+.section h2 {
+    color: #243B4A;
+}
+
+.section-intro {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+
+/* Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #2F4858;
+}
+
+
+/* Plan details */
+
+.plan-list {
+    padding-left: 20px;
+}
+
+.plan-list li {
+    margin-bottom: 8px;
+}
+
+
+/* Tips */
+
+.tip {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-left: 5px solid #2F4858;
+}
+
+
+/* About */
+
+.about-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 750px;
+}
+
+
+/* Error page */
+
+.error-page {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.error-page h1 {
+    font-size: 50px;
+    color: #c0392b;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+/* Tablet */
+
+@media (max-width: 800px) {
+
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+}
